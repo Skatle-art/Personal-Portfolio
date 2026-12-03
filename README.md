@@ -1,23 +1,35 @@
 # Personal Portfolio
 
-A personal portfolio website built to present my projects, technical skills, and professional interests across information systems, software development, and technology solutions.
+A personal portfolio website presenting my software-development projects, technical skills and interests across information systems and business technology.
 
-## Built With
-
+## Technology
 - Blazor
 - ASP.NET Core
 - C#
 - .NET 10
 - Bootstrap
 
-## Development Approach
+## Development approach
+I established the concept and visual direction for the portfolio and used a reference design to communicate the intended interface. AI coding tools in Visual Studio assisted with requirements preparation and implementation. I directed the process, reviewed generated code, refined the interface and made selected code adjustments.
 
-I developed the concept and visual direction for this portfolio before implementation. I used a Copilot-generated reference image to guide the overall UI design, then used GitHub Copilot to help formulate the website requirements and prepare the implementation prompt.
+## What the project demonstrates
+- Building a web application with Blazor and ASP.NET Core.
+- Organising and presenting project and skills information.
+- Translating a visual concept into application requirements and an implemented interface.
+- Reviewing and refining AI-assisted code rather than treating generated output as final.
 
-The application code was generated primarily with AI agents in Visual Studio. I guided the development process, reviewed the generated output, refined the user interface, and made selected code adjustments to better match the intended design and functionality.
+## Run locally
+1. Install the .NET 10 SDK.
+2. Clone this repository.
+3. Open the solution in Visual Studio or run it from the project directory.
+4. Restore dependencies and run the application.
+
+```bash
+dotnet restore
+dotnet run
+```
 
 ## Deployment
+Deployment status and a current public URL are intentionally not listed here. Refer to the repository for the current source code.
 
-The website was previously deployed to Microsoft Azure App Service. That deployment is no longer active.
-
-I am preparing a new deployment using Render. A live website link will be added here once the new deployment is available.
+Repository: https://github.com/Skatle-art/Personal-Portfolio
