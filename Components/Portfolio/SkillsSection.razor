@@ -19,13 +19,13 @@
 @code {
     private static readonly SkillCategory[] Categories =
     [
-        new("Programming Languages", ["C#","Kotlin", "SQL", "HTML5", "CSS3"]),
-        new("Frameworks and Development", ["ASP.NET Core MVC", ".NET", "Entity Framework Core", "Jetpack Compose","MVVM", "ADO.NET", "Blazor", "Windows Forms", "ASP.NET Web Forms"]),
-        new("Databases", ["SQL Server", "Relational database design", "Data modelling","Room Database"]),
-        new("Systems Analysis", ["Information gathering and elicitation","Requirements definition","Requirements prioritisation","User-interface requirements","Requirements validation and stakeholder feedback"]),
-        new("System Design", ["Technology environment design","Application component design","Platform-independent models (PIMs)","Platform-specific models (PSMs)","User-interface design","Database design","Software class and method design"]),
-        new("Data and Business Intelligence", ["Power BI", "Dashboard design", "KPI reporting", "Data visualisation"]),
-        new("Tools and Infrastructure", ["Git", "GitHub", "Visual Studio", "Android Studio", "SQL Server Management Studio", "Draw.io", "Docker", "XAMPP", "Bootstrap", "WordPress", "WooCommerce"])
+        new("Programming", ["C#", "Kotlin", "SQL"]),
+        new(".NET Development", ["ASP.NET Core MVC", "ASP.NET Web Forms", "Blazor", "Entity Framework Core", "Windows Forms", "Object-Oriented Programming"]),
+        new("Databases", ["Microsoft SQL Server", "SQL Server Express", "SQLite", "Room Database", "Relational database design", "Data modelling"]),
+        new("Systems Analysis & Design", ["Requirements analysis", "Functional and non-functional requirements", "Feasibility analysis", "Use case modelling", "ERDs", "DFDs", "Class diagrams", "Sequence diagrams", "State machine diagrams", "Communication diagrams", "Business process analysis"]),
+        new("Business Intelligence & Reporting", ["Microsoft Power BI", "Dashboard development", "Data visualisation", "Embedded reporting", "Crystal Reports"]),
+        new("Web Technologies", ["HTML", "CSS", "Bootstrap", "WordPress", "WooCommerce"]),
+        new("Tools", ["Visual Studio", "SQL Server Management Studio", "Android Studio", "Git", "GitHub", "Draw.io", "Docker"])
     ];
 
     private sealed record SkillCategory(string Name, string[] Items);
