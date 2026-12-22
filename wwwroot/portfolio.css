@@ -39,6 +39,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .hero::before { content: ""; position: absolute; z-index: -1; right: 2%; top: 13%; width: 21%; height: 55%; background: linear-gradient(135deg, transparent 49.7%, var(--off-white) 50%, var(--off-white) 72%, transparent 72.3%); pointer-events: none; }
 .hero-identity { align-self: center; }
 .eyebrow { margin: 0 0 1rem; color: #595959; font-size: .68rem; font-weight: 750; letter-spacing: .19em; line-height: 1.6; }
+.hero-vision { width: fit-content; margin: 0 0 1.1rem; padding: .22rem .65rem; color: var(--white); background: var(--charcoal); font-size: .7rem; font-weight: 800; letter-spacing: .18em; line-height: 1.45; }
 .hero-identity h1 { margin: .5rem 0 1.35rem; color: var(--black); font-size: clamp(3.6rem, 6.1vw, 6.5rem); font-weight: 850; letter-spacing: -.075em; line-height: .84; }
 .hero-identity h1 span { display: block; }
 .text-grey { color: var(--medium-grey); }
