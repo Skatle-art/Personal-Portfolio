@@ -1,5 +1,5 @@
 <section class="content-section section-shell section-muted" id="skills" aria-labelledby="skills-title">
-    <SectionHeading Number="02" Title="TECHNICAL SKILLS" />
+    <SectionHeading Number="02" Title="CORE &amp; TECHNICAL SKILLS" />
     <div class="skills-grid">
         @foreach (var category in Categories)
         {
@@ -19,13 +19,12 @@
 @code {
     private static readonly SkillCategory[] Categories =
     [
-        new("Programming", ["C#", "Kotlin", "SQL"]),
-        new(".NET Development", ["ASP.NET Core MVC", "ASP.NET Web Forms", "Blazor", "Entity Framework Core", "Windows Forms", "Object-Oriented Programming"]),
-        new("Databases", ["Microsoft SQL Server", "SQL Server Express", "SQLite", "Room Database", "Relational database design", "Data modelling"]),
-        new("Systems Analysis & Design", ["Requirements analysis", "Functional and non-functional requirements", "Feasibility analysis", "Use case modelling", "ERDs", "DFDs", "Class diagrams", "Sequence diagrams", "State machine diagrams", "Communication diagrams", "Business process analysis"]),
-        new("Business Intelligence & Reporting", ["Microsoft Power BI", "Dashboard development", "Data visualisation", "Embedded reporting", "Crystal Reports"]),
-        new("Web Technologies", ["HTML", "CSS", "Bootstrap", "WordPress", "WooCommerce"]),
-        new("Tools", ["Visual Studio", "SQL Server Management Studio", "Android Studio", "Git", "GitHub", "Draw.io", "Docker"])
+        new("Business Understanding & Analysis", ["Business environment understanding", "Business process analysis", "Requirements gathering and analysis", "Business problem identification", "Functional and non-functional requirements"]),
+        new("Systems Analysis & Design", ["Systems analysis and design", "Requirements modelling", "Use case modelling", "Data Flow Diagrams", "ERDs and data modelling", "Class diagrams", "Sequence diagrams", "State machine diagrams", "Communication diagrams"]),
+        new("Business Intelligence & Reporting", ["Information and data management", "Microsoft Power BI", "Dashboard development", "Data visualisation", "Embedded reporting", "Crystal Reports"]),
+        new("Programming & .NET Development", ["C#", "Object-Oriented Programming", "ASP.NET Core MVC", "ASP.NET Web Forms", "Blazor", "Entity Framework Core", "Windows Forms", "Dependency Injection"]),
+        new("Databases & Web Technologies", ["SQL", "Microsoft SQL Server", "SQL Server Express", "SQLite", "Relational database design", "HTML", "CSS", "Bootstrap", "WordPress", "WooCommerce"]),
+        new("Development Tools & Mobile", ["Visual Studio", "SQL Server Management Studio", "Git", "GitHub", "Draw.io", "Docker", "Kotlin", "Android Studio", "Jetpack Compose", "Room Database"])
     ];
 
     private sealed record SkillCategory(string Name, string[] Items);
